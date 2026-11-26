@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="cyanPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="purplePill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="greenPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Grid overlay -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="300" y1="0" x2="300" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="900" y1="0" x2="900" y2="675" />
+  </g>
+
+  <!-- Header Banner -->
+  <g transform="translate(60, 36)">
+    <rect x="0" y="0" width="180" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="12" cy="13" r="4" fill="#06b6d4" />
+    <text x="24" y="17" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1">PRODUCTION WORKFLOW</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">AI-Powered Lead Qualification Automation Workflow</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400">Step-by-step pipeline combining automated webhook capture, structured AI classification, CRM sync, and human sign-off.</text>
+  </g>
+
+  <!-- Three Columns: Ingestion & AI Node (Left), CRM & Decision (Middle), Human Gate & Execution (Right) -->
+
+  <!-- Left Column: Ingestion & AI (x: 60) -->
+  <g transform="translate(60, 130)">
+    <!-- Box 1: Ingestion -->
+    <rect width="320" height="100" rx="12" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1.5" filter="url(#shadow)" />
+    <circle cx="28" cy="28" r="12" fill="#0284c7" />
+    <text x="28" y="33" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">1-2</text>
+    <text x="48" y="32" fill="#38bdf8" font-family="sans-serif" font-size="14" font-weight="700">Trigger: Inbound Web Form</text>
+    <text x="16" y="60" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Captures name, email, &amp; message</text>
+    <text x="16" y="78" fill="#94a3b8" font-family="sans-serif" font-size="11">Webhook delivers payload instantly</text>
+  </g>
+
+  <!-- Connector Arrow Down -->
+  <path d="M 220 230 L 220 260" stroke="#38bdf8" stroke-width="2" />
+  <polygon points="220,266 215,256 225,256" fill="#38bdf8" />
+
+  <!-- Box 2: AI Entity Extraction -->
+  <g transform="translate(60, 270)">
+    <rect width="320" height="295" rx="14" fill="url(#cardGrad)" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <!-- Header -->
+    <rect width="320" height="46" rx="14" fill="#8b5cf6" fill-opacity="0.15" />
+    <circle cx="26" cy="23" r="12" fill="#7c3aed" />
+    <text x="26" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">3-4</text>
+    <text x="46" y="28" fill="#c084fc" font-family="sans-serif" font-size="14" font-weight="700">AI Entity Extraction (LLM)</text>
+
+    <!-- Code Block representation -->
+    <g transform="translate(16, 58)">
+      <rect width="288" height="175" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+      <text x="10" y="20" fill="#94a3b8" font-family="monospace" font-size="10">// Structured JSON Schema Output</text>
+      <text x="10" y="38" fill="#e2e8f0" font-family="monospace" font-size="11">{</text>
+      <text x="20" y="56" fill="#38bdf8" font-family="monospace" font-size="11">"lead_category": <tspan fill="#34d399">"qualified"</tspan>,</text>
+      <text x="20" y="74" fill="#38bdf8" font-family="monospace" font-size="11">"company_type": <tspan fill="#34d399">"SaaS Enterprise"</tspan>,</text>
+      <text x="20" y="92" fill="#38bdf8" font-family="monospace" font-size="11">"priority": <tspan fill="#f59e0b">"high"</tspan>,</text>
+      <text x="20" y="110" fill="#38bdf8" font-family="monospace" font-size="11">"problem": <tspan fill="#e2e8f0">"CRM sync delays"</tspan>,</text>
+      <text x="20" y="128" fill="#38bdf8" font-family="monospace" font-size="11">"suggested_action": <tspan fill="#34d399">"Book Demo"</tspan>,</text>
+      <text x="20" y="146" fill="#38bdf8" font-family="monospace" font-size="11">"requires_review": <tspan fill="#ec4899">true</tspan></text>
+      <text x="10" y="164" fill="#e2e8f0" font-family="monospace" font-size="11">}</text>
+    </g>
+
+    <text x="16" y="255" fill="#a78bfa" font-family="sans-serif" font-size="11" font-weight="700">STRICT VALIDATION GATE:</text>
+    <text x="16" y="272" fill="#cbd5e1" font-family="sans-serif" font-size="11">Schema validator verifies required fields.</text>
+  </g>
+
+  <!-- Arrow Left to Middle -->
+  <path d="M 380 400 L 440 400" stroke="#8b5cf6" stroke-width="2.5" />
+  <polygon points="446,400 436,395 436,405" fill="#8b5cf6" />
+
+  <!-- Middle Column: CRM & Routing Logic (x: 450) -->
+  <g transform="translate(450, 130)">
+    <!-- Box 3: Schema Validation -->
+    <rect width="320" height="100" rx="12" fill="url(#cardGrad)" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)" />
+    <circle cx="28" cy="28" r="12" fill="#059669" />
+    <text x="28" y="33" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">5</text>
+    <text x="48" y="32" fill="#34d399" font-family="sans-serif" font-size="14" font-weight="700">Validation &amp; Match Rules</text>
+    <text x="16" y="60" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Confirms priority fits enum values</text>
+    <text x="16" y="78" fill="#94a3b8" font-family="sans-serif" font-size="11">Flags missing fields for human queue</text>
+  </g>
+
+  <!-- Connector Down -->
+  <path d="M 610 230 L 610 260" stroke="#10b981" stroke-width="2" />
+  <polygon points="610,266 605,256 615,256" fill="#10b981" />
+
+  <!-- Box 4: CRM Sync & Routing -->
+  <g transform="translate(450, 270)">
+    <rect width="320" height="135" rx="14" fill="url(#cardGrad)" stroke="#0ea5e9" stroke-width="1.5" filter="url(#shadow)" />
+    <circle cx="28" cy="28" r="12" fill="#0284c7" />
+    <text x="28" y="33" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">6-7</text>
+    <text x="48" y="32" fill="#38bdf8" font-family="sans-serif" font-size="14" font-weight="700">CRM Record &amp; Auto-Routing</text>
+    <text x="16" y="62" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Creates or enriches contact in CRM</text>
+    <text x="16" y="82" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Assigns account executive by territory</text>
+    <text x="16" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Posts notification to sales Slack channel</text>
+  </g>
+
+  <!-- Connector Down -->
+  <path d="M 610 405 L 610 435" stroke="#0ea5e9" stroke-width="2" />
+  <polygon points="610,441 605,431 615,431" fill="#0ea5e9" />
+
+  <!-- Box 5: AI Draft Email -->
+  <g transform="translate(450, 445)">
+    <rect width="320" height="120" rx="14" fill="url(#cardGrad)" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)" />
+    <circle cx="28" cy="28" r="12" fill="#4f46e5" />
+    <text x="28" y="33" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">8</text>
+    <text x="48" y="32" fill="#818cf8" font-family="sans-serif" font-size="14" font-weight="700">Personalized Response Draft</text>
+    <text x="16" y="60" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Generates tailored email response</text>
+    <text x="16" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Incorporates customer's specific needs</text>
+    <text x="16" y="100" fill="#a5b4fc" font-family="sans-serif" font-size="11">Pre-fills discovery call booking link</text>
+  </g>
+
+  <!-- Arrow Middle to Right -->
+  <path d="M 770 500 L 830 500" stroke="#6366f1" stroke-width="2.5" />
+  <polygon points="836,500 826,495 826,505" fill="#6366f1" />
+
+  <!-- Right Column: Human Gate & Execution (x: 840) -->
+  <g transform="translate(840, 130)">
+    <!-- Box 6: Human Checkpoint -->
+    <rect width="300" height="230" rx="14" fill="url(#cardGrad)" stroke="#ec4899" stroke-width="2" filter="url(#shadow)" />
+    <!-- Top badge -->
+    <rect width="300" height="46" rx="14" fill="#ec4899" fill-opacity="0.15" />
+    <circle cx="28" cy="23" r="12" fill="#db2777" />
+    <text x="28" y="28" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">9</text>
+    <text x="48" y="28" fill="#f472b6" font-family="sans-serif" font-size="14" font-weight="700">Human Approval Gate</text>
+
+    <text x="16" y="70" fill="#fbcfe8" font-family="sans-serif" font-size="11" font-weight="700">CRITICAL QUALITY CHECKPOINT</text>
+    <text x="16" y="92" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Sales rep receives draft notification</text>
+    <text x="16" y="114" fill="#cbd5e1" font-family="sans-serif" font-size="12">• One-click review in CRM or Slack</text>
+    <text x="16" y="136" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Can edit text or approve instantly</text>
+    
+    <!-- Button UI representation -->
+    <g transform="translate(16, 155)">
+      <rect width="130" height="34" rx="6" fill="#10b981" />
+      <text x="65" y="22" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">✓ One-Click Send</text>
+      <rect x="140" y="0" width="128" height="34" rx="6" fill="#334155" />
+      <text x="204" y="22" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="12" font-weight="600">✎ Quick Edit</text>
+    </g>
+    <text x="16" y="210" fill="#f472b6" font-family="sans-serif" font-size="11">Protects customer relationship trust</text>
+  </g>
+
+  <!-- Connector Down -->
+  <path d="M 990 360 L 990 395" stroke="#ec4899" stroke-width="2" />
+  <polygon points="990,401 985,391 995,391" fill="#ec4899" />
+
+  <!-- Box 7: Final Execution -->
+  <g transform="translate(840, 405)">
+    <rect width="300" height="160" rx="14" fill="url(#cardGrad)" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)" />
+    <circle cx="28" cy="28" r="12" fill="#059669" />
+    <text x="28" y="33" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold">10</text>
+    <text x="48" y="32" fill="#34d399" font-family="sans-serif" font-size="14" font-weight="700">Delivery &amp; Audit Logging</text>
+    <text x="16" y="62" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Email dispatched from rep's account</text>
+    <text x="16" y="82" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Calendar task scheduled in CRM</text>
+    <text x="16" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Interaction timestamped in telemetry</text>
+    <text x="16" y="130" fill="#6ee7b7" font-family="sans-serif" font-size="11" font-weight="600">Average response time: &lt; 3 minutes</text>
+  </g>
+
+  <!-- Bottom Takeaway Bar -->
+  <g transform="translate(60, 604)">
+    <rect width="1080" height="42" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="540" y="26" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+      <tspan fill="#34d399" font-weight="700">Workflow Secret:</tspan> The AI does the heavy reading, classifying, and drafting. The human retains final control in 10 seconds per lead.
+    </text>
+  </g>
+</svg>

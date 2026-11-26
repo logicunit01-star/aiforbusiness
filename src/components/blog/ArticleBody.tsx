@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Article, ArticleFaq } from '@/types/article';
 import { HelpCircle, Sparkles, ArrowRight, MessageSquareQuote } from 'lucide-react';
 import AiReadinessCalculator from './AiReadinessCalculator';
+import AiProcessAutomationCalculator from './AiProcessAutomationCalculator';
 
 interface ArticleBodyProps {
   htmlContent: string;
@@ -10,33 +11,63 @@ interface ArticleBodyProps {
 }
 
 export default function ArticleBody({ htmlContent, faqs, suggestedInContent }: ArticleBodyProps) {
-  // Check if interactive calculator is embedded via placeholder
-  const calculatorPlaceholder = /<div id=["']ai-readiness-calculator["']>\s*<\/div>/i;
-  const hasCalculator = calculatorPlaceholder.test(htmlContent);
-  const parts = hasCalculator ? htmlContent.split(calculatorPlaceholder) : [htmlContent];
+  // Check if interactive tools are embedded via placeholder
+  const processCalcRegex = /<div id=["']ai-process-automation-calculator["']>\s*<\/div>/i;
+  const readinessCalcRegex = /<div id=["']ai-readiness-calculator["']>\s*<\/div>/i;
+
+  let contentNodes: React.ReactNode;
+
+  if (processCalcRegex.test(htmlContent)) {
+    const parts = htmlContent.split(processCalcRegex);
+    contentNodes = (
+      <>
+        <div
+          className="article-prose w-full max-w-none"
+          dangerouslySetInnerHTML={{ __html: parts[0] }}
+        />
+        <div className="my-10">
+          <AiProcessAutomationCalculator />
+        </div>
+        {parts[1] && (
+          <div
+            className="article-prose w-full max-w-none"
+            dangerouslySetInnerHTML={{ __html: parts[1] }}
+          />
+        )}
+      </>
+    );
+  } else if (readinessCalcRegex.test(htmlContent)) {
+    const parts = htmlContent.split(readinessCalcRegex);
+    contentNodes = (
+      <>
+        <div
+          className="article-prose w-full max-w-none"
+          dangerouslySetInnerHTML={{ __html: parts[0] }}
+        />
+        <div className="my-10">
+          <AiReadinessCalculator />
+        </div>
+        {parts[1] && (
+          <div
+            className="article-prose w-full max-w-none"
+            dangerouslySetInnerHTML={{ __html: parts[1] }}
+          />
+        )}
+      </>
+    );
+  } else {
+    contentNodes = (
+      <div
+        className="article-prose w-full max-w-none"
+        dangerouslySetInnerHTML={{ __html: htmlContent }}
+      />
+    );
+  }
 
   return (
     <div className="w-full">
-      {/* Main Prose Content Part 1 */}
-      <div
-        className="article-prose w-full max-w-none"
-        dangerouslySetInnerHTML={{ __html: parts[0] }}
-      />
-
-      {/* Embedded Interactive Tool */}
-      {hasCalculator && (
-        <>
-          <div className="my-10">
-            <AiReadinessCalculator />
-          </div>
-          {parts[1] && (
-            <div
-              className="article-prose w-full max-w-none"
-              dangerouslySetInnerHTML={{ __html: parts[1] }}
-            />
-          )}
-        </>
-      )}
+      {/* Main Prose Content */}
+      {contentNodes}
 
       {/* In-Article Recommended Read Card */}
       {suggestedInContent && (
