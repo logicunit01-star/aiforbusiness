@@ -13,6 +13,8 @@ export interface Article {
   slug: string;
   title: string;
   description: string;
+  metaTitle?: string;
+  metaDescription?: string;
   date: string;
   modifiedDate?: string;
   category: ArticleCategory;

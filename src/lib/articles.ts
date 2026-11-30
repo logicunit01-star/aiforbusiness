@@ -24,6 +24,8 @@ export function getAllArticles(): Article[] {
         slug,
         title: data.title || '',
         description: data.description || '',
+        metaTitle: data.metaTitle || data.seoTitle || '',
+        metaDescription: data.metaDescription || data.seoDescription || '',
         date: data.date || '',
         modifiedDate: data.modifiedDate || data.date || '',
         category: (data.category as ArticleCategory) || 'Business Strategy',

@@ -35,15 +35,20 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
     ? article.featuredImage
     : `https://aiforbusinesshub.com${article.featuredImage}`;
 
+  const metaTitle = article.metaTitle || article.title;
+  const metaDescription = article.metaDescription || article.description;
+
   return {
-    title: article.title,
-    description: article.description,
+    title: {
+      absolute: metaTitle,
+    },
+    description: metaDescription,
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
-      title: article.title,
-      description: article.description,
+      title: metaTitle,
+      description: metaDescription,
       url: canonicalUrl,
       type: 'article',
       publishedTime: article.date,
@@ -55,14 +60,14 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: article.featuredImageAlt || article.title,
+          alt: article.featuredImageAlt || metaTitle,
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
-      title: article.title,
-      description: article.description,
+      title: metaTitle,
+      description: metaDescription,
       images: [ogImage],
     },
   };
