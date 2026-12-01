@@ -3,6 +3,7 @@ import { Article, ArticleFaq } from '@/types/article';
 import { HelpCircle, Sparkles, ArrowRight, MessageSquareQuote } from 'lucide-react';
 import AiReadinessCalculator from './AiReadinessCalculator';
 import AiProcessAutomationCalculator from './AiProcessAutomationCalculator';
+import RagReadinessRoiCalculator from './RagReadinessRoiCalculator';
 
 interface ArticleBodyProps {
   htmlContent: string;
@@ -10,43 +11,35 @@ interface ArticleBodyProps {
   suggestedInContent?: Article | null;
 }
 
+const INTERACTIVE_EMBEDS: Array<{ pattern: RegExp; component: React.ReactNode }> = [
+  {
+    pattern: /<div id=["']ai-process-automation-calculator["']>\s*<\/div>/i,
+    component: <AiProcessAutomationCalculator />,
+  },
+  {
+    pattern: /<div id=["']ai-readiness-calculator["']>\s*<\/div>/i,
+    component: <AiReadinessCalculator />,
+  },
+  {
+    pattern: /<div id=["']rag-calculator["']>\s*<\/div>/i,
+    component: <RagReadinessRoiCalculator />,
+  },
+];
+
 export default function ArticleBody({ htmlContent, faqs, suggestedInContent }: ArticleBodyProps) {
-  // Check if interactive tools are embedded via placeholder
-  const processCalcRegex = /<div id=["']ai-process-automation-calculator["']>\s*<\/div>/i;
-  const readinessCalcRegex = /<div id=["']ai-readiness-calculator["']>\s*<\/div>/i;
+  const matchedEmbed = INTERACTIVE_EMBEDS.find((embed) => embed.pattern.test(htmlContent));
 
   let contentNodes: React.ReactNode;
 
-  if (processCalcRegex.test(htmlContent)) {
-    const parts = htmlContent.split(processCalcRegex);
+  if (matchedEmbed) {
+    const parts = htmlContent.split(matchedEmbed.pattern);
     contentNodes = (
       <>
         <div
           className="article-prose w-full max-w-none"
           dangerouslySetInnerHTML={{ __html: parts[0] }}
         />
-        <div className="my-10">
-          <AiProcessAutomationCalculator />
-        </div>
-        {parts[1] && (
-          <div
-            className="article-prose w-full max-w-none"
-            dangerouslySetInnerHTML={{ __html: parts[1] }}
-          />
-        )}
-      </>
-    );
-  } else if (readinessCalcRegex.test(htmlContent)) {
-    const parts = htmlContent.split(readinessCalcRegex);
-    contentNodes = (
-      <>
-        <div
-          className="article-prose w-full max-w-none"
-          dangerouslySetInnerHTML={{ __html: parts[0] }}
-        />
-        <div className="my-10">
-          <AiReadinessCalculator />
-        </div>
+        <div className="my-10">{matchedEmbed.component}</div>
         {parts[1] && (
           <div
             className="article-prose w-full max-w-none"

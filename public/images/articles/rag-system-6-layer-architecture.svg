@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Header -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="210" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#8b5cf6" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">SYSTEM ARCHITECTURE</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">6 Core Components of a Production Business RAG System</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">Every layer required to transform raw company files into a secure, searchable AI knowledge assistant.</text>
+  </g>
+
+  <!-- Connecting flow paths -->
+  <path d="M 405 245 L 427 245" stroke="#3b82f6" stroke-width="2.5" />
+  <polygon points="424,239 432,245 424,251" fill="#3b82f6" />
+  <path d="M 775 245 L 797 245" stroke="#06b6d4" stroke-width="2.5" />
+  <polygon points="794,239 802,245 794,251" fill="#06b6d4" />
+
+  <path d="M 970 356 L 970 374 L 230 374 L 230 390" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="6 4" />
+  <polygon points="224,386 230,395 236,386" fill="#6366f1" />
+
+  <path d="M 405 505 L 427 505" stroke="#8b5cf6" stroke-width="2.5" />
+  <polygon points="424,499 432,505 424,511" fill="#8b5cf6" />
+  <path d="M 775 505 L 797 505" stroke="#10b981" stroke-width="2.5" />
+  <polygon points="794,499 802,505 794,511" fill="#10b981" />
+
+  <!-- Component 1 -->
+  <g transform="translate(60, 140)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#2563eb" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">01</text>
+    <text x="62" y="30" fill="#60a5fa" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">INPUT LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Knowledge Sources</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• PDFs, policies, manuals &amp; contracts</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Website FAQs &amp; help center articles</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Word docs &amp; Excel pricing sheets</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• CRM tickets &amp; SQL product databases</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#60a5fa" font-family="sans-serif" font-size="11" font-weight="600">Rule: Clean outdated data before indexing</text>
+  </g>
+
+  <!-- Component 2 -->
+  <g transform="translate(430, 140)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#0891b2" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">02</text>
+    <text x="62" y="30" fill="#22d3ee" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">INGESTION LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Document Processing</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Text extraction &amp; OCR for scanned PDFs</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Noise removal &amp; table normalization</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Section-aware document chunking</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Metadata: date, owner &amp; access roles</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#22d3ee" font-family="sans-serif" font-size="11" font-weight="600">Rule: Preserve headings inside each chunk</text>
+  </g>
+
+  <!-- Component 3 -->
+  <g transform="translate(800, 140)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#4f46e5" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">03</text>
+    <text x="62" y="30" fill="#818cf8" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">SEMANTIC LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Embeddings Model</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Converts text into numerical vectors</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Captures intent beyond exact keywords</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Links "cancel plan" &amp; "end membership"</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• API or open-source embedding models</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#818cf8" font-family="sans-serif" font-size="11" font-weight="600">Goal: Match conceptual meaning accurately</text>
+  </g>
+
+  <!-- Component 4 -->
+  <g transform="translate(60, 398)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#7c3aed" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">04</text>
+    <text x="62" y="30" fill="#a78bfa" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">INDEXING LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Vector DB / Search Index</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Stores vectors, text &amp; metadata filters</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Vector tools: pgvector, Pinecone, Qdrant</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Search tools: Elasticsearch, Azure Search</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Hybrid search captures SKUs &amp; concepts</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#a78bfa" font-family="sans-serif" font-size="11" font-weight="600">Tip: Combine keyword + vector retrieval</text>
+  </g>
+
+  <!-- Component 5 -->
+  <g transform="translate(430, 398)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#ec4899" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#db2777" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">05</text>
+    <text x="62" y="30" fill="#f472b6" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">CONTROL LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Orchestration &amp; Security</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Authentication &amp; document permissions</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Prompt injection &amp; safety filtering</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Chat memory &amp; prompt assembly</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Citations, logging &amp; answer evaluation</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#f472b6" font-family="sans-serif" font-size="11" font-weight="600">Critical: Enforce ACLs BEFORE retrieval</text>
+  </g>
+
+  <!-- Component 6 -->
+  <g transform="translate(800, 398)">
+    <rect width="340" height="212" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="18" y="16" width="32" height="32" rx="8" fill="#059669" />
+    <text x="34" y="38" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800">06</text>
+    <text x="62" y="30" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1">GENERATION LAYER</text>
+    <text x="62" y="47" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">Large Language Model</text>
+
+    <text x="18" y="80" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Reads question + verified excerpts</text>
+    <text x="18" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Cloud APIs or self-hosted models</text>
+    <text x="18" y="124" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Synthesizes clear natural answers</text>
+    <text x="18" y="146" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">• Returns verified source references</text>
+
+    <rect x="18" y="166" width="304" height="30" rx="6" fill="#0f172a" />
+    <text x="30" y="185" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="600">Output: Grounded response + citations</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="60" y="646" fill="#64748b" font-family="sans-serif" font-size="12">Architecture flows left-to-right during ingestion (01–04) and triggers live during user queries (04–06).</text>
+</svg>
