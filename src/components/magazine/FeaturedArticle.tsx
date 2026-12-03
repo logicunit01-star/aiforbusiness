@@ -14,20 +14,19 @@ export default function FeaturedArticle({ article }: FeaturedArticleProps) {
       <div className="relative overflow-hidden rounded-2xl bg-white border border-slate-200/80 shadow-xs transition-shadow hover:shadow-md group">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-stretch">
           {/* Image Column */}
-          <div className="lg:col-span-7 relative min-h-[300px] sm:min-h-[400px] lg:min-h-[480px] bg-slate-100 overflow-hidden">
+          <div className="lg:col-span-7 relative aspect-16/9 lg:aspect-auto lg:min-h-[420px] bg-[#0c1322] overflow-hidden">
             <Image
               src={article.featuredImage}
               alt={article.featuredImageAlt || article.title}
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 58vw"
-              className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-500 ease-out"
+              className="object-contain object-center group-hover:scale-[1.02] transition-transform duration-500 ease-out"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent lg:hidden" />
           </div>
 
           {/* Content Column */}
-          <div className="lg:col-span-5 p-6 sm:p-10 lg:p-12 flex flex-col justify-between bg-white">
+          <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between bg-white">
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <span className="inline-flex items-center text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 border border-blue-100 px-2.5 py-1 rounded-sm">

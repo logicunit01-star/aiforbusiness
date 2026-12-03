@@ -15,7 +15,7 @@ export default function ArticleCard({ article, priority = false }: ArticleCardPr
       {/* Thumbnail */}
       <Link
         href={`/blog/${article.slug}`}
-        className="relative block aspect-16/10 bg-slate-100 overflow-hidden focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-blue-600"
+        className="relative block aspect-16/9 bg-[#0c1322] overflow-hidden focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-blue-600"
         tabIndex={-1}
       >
         <Image
@@ -24,7 +24,7 @@ export default function ArticleCard({ article, priority = false }: ArticleCardPr
           fill
           priority={priority}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover group-hover:scale-[1.03] transition-transform duration-300 ease-out"
+          className="object-contain object-center group-hover:scale-[1.03] transition-transform duration-300 ease-out"
         />
         <div className="absolute top-3 left-3">
           <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-slate-800 bg-white/95 backdrop-blur-xs px-2.5 py-1 rounded-sm shadow-xs border border-slate-200/60">
