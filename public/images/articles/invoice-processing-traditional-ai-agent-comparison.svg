@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="210" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#06b6d4" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">INVOICE WORKFLOW EXAMPLE</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">3 Ways to Process Supplier Invoices</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">How Traditional Software, AI Automation, and an AI Agent handle the exact same finance workflow.</text>
+  </g>
+
+  <!-- Option A: Traditional Software -->
+  <g transform="translate(60, 140)">
+    <rect width="340" height="440" rx="16" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="340" height="64" rx="16" fill="#172554" fill-opacity="0.65" />
+    <path d="M 0 64 L 340 64" stroke="#334155" stroke-width="1" />
+    <text x="20" y="30" fill="#60a5fa" font-family="sans-serif" font-size="16" font-weight="800">Option A: Traditional Software</text>
+    <text x="20" y="49" fill="#94a3b8" font-family="sans-serif" font-size="12">Fixed Templates &amp; Predefined Fields</text>
+
+    <rect x="20" y="84" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="112" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">1. Receive standard invoice template</text>
+
+    <line x1="170" y1="130" x2="170" y2="148" stroke="#3b82f6" stroke-width="2" />
+    <rect x="20" y="148" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="176" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">2. Read exact fixed field positions</text>
+
+    <line x1="170" y1="194" x2="170" y2="212" stroke="#3b82f6" stroke-width="2" />
+    <rect x="20" y="212" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="240" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">3. Validate numbers &amp; limit rules</text>
+
+    <line x1="170" y1="258" x2="170" y2="276" stroke="#3b82f6" stroke-width="2" />
+    <rect x="20" y="276" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="304" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">4. Store &amp; route by fixed rule table</text>
+
+    <rect x="20" y="344" width="300" height="76" rx="10" fill="#450a0a" fill-opacity="0.35" stroke="#ef4444" stroke-width="1" />
+    <text x="34" y="368" fill="#fca5a5" font-family="sans-serif" font-size="11" font-weight="700">LIMITATION</text>
+    <text x="34" y="388" fill="#e2e8f0" font-family="sans-serif" font-size="12">Fails when suppliers send varying</text>
+    <text x="34" y="405" fill="#e2e8f0" font-family="sans-serif" font-size="12">PDF layouts or unstructured text.</text>
+  </g>
+
+  <!-- Option B: AI Automation -->
+  <g transform="translate(430, 140)">
+    <rect width="340" height="440" rx="16" fill="#1e293b" stroke="#06b6d4" stroke-width="2" filter="url(#shadow)" />
+    <rect width="340" height="64" rx="16" fill="#083344" fill-opacity="0.7" />
+    <path d="M 0 64 L 340 64" stroke="#334155" stroke-width="1" />
+    <text x="20" y="30" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="800">Option B: AI Automation</text>
+    <text x="20" y="49" fill="#94a3b8" font-family="sans-serif" font-size="12">Defined Workflow + AI Extraction</text>
+
+    <rect x="20" y="84" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="112" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">1. Detect new supplier invoice email</text>
+
+    <line x1="170" y1="130" x2="170" y2="148" stroke="#06b6d4" stroke-width="2" />
+    <rect x="20" y="148" width="300" height="46" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1" />
+    <text x="34" y="176" fill="#67e8f9" font-family="sans-serif" font-size="12.5">2. AI extracts vendor, items &amp; totals</text>
+
+    <line x1="170" y1="194" x2="170" y2="212" stroke="#06b6d4" stroke-width="2" />
+    <rect x="20" y="212" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="240" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">3. Rules compare against open PO</text>
+
+    <line x1="170" y1="258" x2="170" y2="276" stroke="#06b6d4" stroke-width="2" />
+    <rect x="20" y="276" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="304" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">4. Sync clean data or flag discrepancy</text>
+
+    <rect x="20" y="344" width="300" height="76" rx="10" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-width="1" />
+    <text x="34" y="368" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">BEST FIT</text>
+    <text x="34" y="388" fill="#ffffff" font-family="sans-serif" font-size="12">Mostly predictable workflow where</text>
+    <text x="34" y="405" fill="#ffffff" font-family="sans-serif" font-size="12">variable PDFs need interpretation.</text>
+  </g>
+
+  <!-- Option C: AI Agent -->
+  <g transform="translate(800, 140)">
+    <rect width="340" height="440" rx="16" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="340" height="64" rx="16" fill="#2e1065" fill-opacity="0.65" />
+    <path d="M 0 64 L 340 64" stroke="#334155" stroke-width="1" />
+    <text x="20" y="30" fill="#c4b5fd" font-family="sans-serif" font-size="16" font-weight="800">Option C: AI Agent</text>
+    <text x="20" y="49" fill="#94a3b8" font-family="sans-serif" font-size="12">Multi-System Investigation &amp; Prep</text>
+
+    <rect x="20" y="84" width="300" height="46" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="34" y="112" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">1. Goal: Investigate &amp; prep approval</text>
+
+    <line x1="170" y1="130" x2="170" y2="148" stroke="#8b5cf6" stroke-width="2" />
+    <rect x="20" y="148" width="300" height="46" rx="8" fill="#0f172a" stroke="#8b5cf6" stroke-width="1" />
+    <text x="34" y="176" fill="#ddd6fe" font-family="sans-serif" font-size="12.5">2. Queries PO, delivery &amp; vendor logs</text>
+
+    <line x1="170" y1="194" x2="170" y2="212" stroke="#8b5cf6" stroke-width="2" />
+    <rect x="20" y="212" width="300" height="46" rx="8" fill="#0f172a" stroke="#8b5cf6" stroke-width="1" />
+    <text x="34" y="240" fill="#ddd6fe" font-family="sans-serif" font-size="12.5">3. Investigates missing/mismatched items</text>
+
+    <line x1="170" y1="258" x2="170" y2="276" stroke="#8b5cf6" stroke-width="2" />
+    <rect x="20" y="276" width="300" height="46" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1" />
+    <text x="34" y="304" fill="#34d399" font-family="sans-serif" font-size="12.5">4. Submits recommendation for sign-off</text>
+
+    <rect x="20" y="344" width="300" height="76" rx="10" fill="#2e1065" fill-opacity="0.45" stroke="#8b5cf6" stroke-width="1" />
+    <text x="34" y="368" fill="#c4b5fd" font-family="sans-serif" font-size="11" font-weight="700">BEST FIT</text>
+    <text x="34" y="388" fill="#ffffff" font-family="sans-serif" font-size="12">Discrepancy investigation where next</text>
+    <text x="34" y="405" fill="#ffffff" font-family="sans-serif" font-size="12">steps depend on system discoveries.</text>
+  </g>
+
+  <!-- Bottom Banner -->
+  <g transform="translate(60, 600)">
+    <rect width="1080" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <circle cx="24" cy="24" r="5" fill="#f59e0b" />
+    <text x="42" y="29" fill="#cbd5e1" font-family="sans-serif" font-size="13" font-weight="600">Production Rule: Keep tax &amp; subtotal math in deterministic code and enforce human approval before releasing payments.</text>
+  </g>
+</svg>

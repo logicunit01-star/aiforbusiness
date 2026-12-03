@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(60, 32)">
+    <rect x="0" y="0" width="195" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#10b981" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">DECISION FRAMEWORK</text>
+
+    <text x="0" y="54" fill="#ffffff" font-family="sans-serif" font-size="27" font-weight="800" letter-spacing="-0.5">Decision Tree: Which Automation Technology Fits Your Task?</text>
+    <text x="0" y="77" fill="#94a3b8" font-family="sans-serif" font-size="13.5">Start with the simplest reliable option and add AI complexity only where the task requires judgment.</text>
+  </g>
+
+  <!-- Start Node -->
+  <g transform="translate(360, 128)">
+    <rect width="480" height="52" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="240" y="32" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="700">START: What Does the Business Task Require?</text>
+  </g>
+
+  <!-- Branch Lines -->
+  <path d="M 600 180 L 600 202 L 225 202 L 225 222" fill="none" stroke="#3b82f6" stroke-width="2.5" />
+  <path d="M 600 180 L 600 222" fill="none" stroke="#06b6d4" stroke-width="2.5" />
+  <path d="M 600 180 L 600 202 L 975 202 L 975 222" fill="none" stroke="#8b5cf6" stroke-width="2.5" />
+  <polygon points="220,219 225,227 230,219" fill="#3b82f6" />
+  <polygon points="595,219 600,227 605,219" fill="#06b6d4" />
+  <polygon points="970,219 975,227 980,219" fill="#8b5cf6" />
+
+  <!-- Branch 1 -->
+  <g transform="translate(60, 228)">
+    <rect width="330" height="222" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="20" y="16" width="290" height="44" rx="8" fill="#0f172a" />
+    <text x="165" y="35" text-anchor="middle" fill="#93c5fd" font-family="sans-serif" font-size="11" font-weight="700">CONDITION 1</text>
+    <text x="165" y="51" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="12.5" font-weight="600">Predictable &amp; Rule-Based?</text>
+
+    <rect x="128" y="70" width="74" height="22" rx="11" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1" />
+    <text x="165" y="85" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">YES</text>
+
+    <rect x="20" y="104" width="290" height="100" rx="10" fill="#172554" fill-opacity="0.65" stroke="#3b82f6" stroke-width="1" />
+    <text x="165" y="132" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-size="16" font-weight="800">Traditional Software</text>
+    <text x="165" y="156" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="12">Or standard rule-based workflow</text>
+    <text x="165" y="176" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11.5">Billing, taxes, stock updates, alerts</text>
+  </g>
+
+  <!-- Branch 2 -->
+  <g transform="translate(435, 228)">
+    <rect width="330" height="222" rx="14" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="20" y="16" width="290" height="44" rx="8" fill="#0f172a" />
+    <text x="165" y="35" text-anchor="middle" fill="#67e8f9" font-family="sans-serif" font-size="11" font-weight="700">CONDITION 2 (IF NO ABOVE)</text>
+    <text x="165" y="51" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="12.5" font-weight="600">Needs Text / Document Reading?</text>
+
+    <rect x="128" y="70" width="74" height="22" rx="11" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1" />
+    <text x="165" y="85" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">YES</text>
+
+    <rect x="20" y="104" width="290" height="100" rx="10" fill="#083344" fill-opacity="0.7" stroke="#06b6d4" stroke-width="1" />
+    <text x="165" y="132" text-anchor="middle" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="800">AI Automation</text>
+    <text x="165" y="156" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="12">Defined workflow with AI steps</text>
+    <text x="165" y="176" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11.5">Classify emails, extract PDFs, draft</text>
+  </g>
+
+  <!-- Branch 3 -->
+  <g transform="translate(810, 228)">
+    <rect width="330" height="222" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="20" y="16" width="290" height="44" rx="8" fill="#0f172a" />
+    <text x="165" y="35" text-anchor="middle" fill="#ddd6fe" font-family="sans-serif" font-size="11" font-weight="700">CONDITION 3 (IF NO ABOVE)</text>
+    <text x="165" y="51" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="12.5" font-weight="600">Must Plan Steps &amp; Choose Tools?</text>
+
+    <rect x="128" y="70" width="74" height="22" rx="11" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1" />
+    <text x="165" y="85" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">YES</text>
+
+    <rect x="20" y="104" width="290" height="100" rx="10" fill="#2e1065" fill-opacity="0.65" stroke="#8b5cf6" stroke-width="1" />
+    <text x="165" y="132" text-anchor="middle" fill="#c4b5fd" font-family="sans-serif" font-size="16" font-weight="800">AI Agent (Scoped)</text>
+    <text x="165" y="156" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="12">Adaptive goal-driven execution</text>
+    <text x="165" y="176" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11.5">Cross-system lookup &amp; investigation</text>
+  </g>
+
+  <!-- Convergence lines to Risk Gate -->
+  <line x1="225" y1="450" x2="225" y2="482" stroke="#475569" stroke-width="2" />
+  <line x1="600" y1="450" x2="600" y2="482" stroke="#475569" stroke-width="2" />
+  <line x1="975" y1="450" x2="975" y2="482" stroke="#475569" stroke-width="2" />
+
+  <!-- Final Risk Checkpoint Panel -->
+  <g transform="translate(60, 484)">
+    <rect width="1080" height="158" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)" />
+    <rect x="24" y="16" width="220" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1" />
+    <text x="134" y="32" text-anchor="middle" fill="#fbbf24" font-family="sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">FINAL RISK CHECKPOINT</text>
+    <text x="260" y="33" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">What happens if the system makes a mistake?</text>
+
+    <!-- 3 Risk Cards -->
+    <rect x="24" y="56" width="328" height="82" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1" />
+    <text x="40" y="80" fill="#34d399" font-family="sans-serif" font-size="12" font-weight="700">LOW IMPACT (Internal Drafts)</text>
+    <text x="40" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Ordinary employee review &amp; logging</text>
+    <text x="40" y="120" fill="#94a3b8" font-family="sans-serif" font-size="11.5">• Safe for high automation</text>
+
+    <rect x="376" y="56" width="328" height="82" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="1" />
+    <text x="392" y="80" fill="#22d3ee" font-family="sans-serif" font-size="12" font-weight="700">MODERATE IMPACT (Customer Tickets)</text>
+    <text x="392" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Validation rules &amp; confidence thresholds</text>
+    <text x="392" y="120" fill="#94a3b8" font-family="sans-serif" font-size="11.5">• Clear escalation path to human agents</text>
+
+    <rect x="728" y="56" width="328" height="82" rx="10" fill="#1e293b" stroke="#ef4444" stroke-width="1" />
+    <text x="744" y="80" fill="#fca5a5" font-family="sans-serif" font-size="12" font-weight="700">HIGH IMPACT (Payments &amp; Contracts)</text>
+    <text x="744" y="102" fill="#cbd5e1" font-family="sans-serif" font-size="12">• Mandatory human approval gate</text>
+    <text x="744" y="120" fill="#94a3b8" font-family="sans-serif" font-size="11.5">• Least-privilege permissions + audit logs</text>
+  </g>
+</svg>

@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="215" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#3b82f6" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">TECHNOLOGY COMPARISON</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Traditional Software vs. AI Automation vs. AI Agents</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">Comparing workflow predictability, decision-making, inputs, and where each approach delivers the best fit.</text>
+  </g>
+
+  <!-- Column 1: Traditional Software -->
+  <g transform="translate(60, 138)">
+    <rect width="340" height="442" rx="16" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="340" height="72" rx="16" fill="#172554" fill-opacity="0.7" />
+    <path d="M 0 72 L 340 72" stroke="#334155" stroke-width="1" />
+    <rect x="20" y="18" width="36" height="36" rx="9" fill="#2563eb" />
+    <text x="38" y="42" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">01</text>
+    <text x="68" y="34" fill="#60a5fa" font-family="sans-serif" font-size="17" font-weight="800">Traditional Software</text>
+    <text x="68" y="53" fill="#cbd5e1" font-family="sans-serif" font-size="12">Deterministic Programmed Logic</text>
+
+    <g transform="translate(20, 88)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">EXECUTION PATTERN</text>
+      <text x="14" y="41" fill="#f8fafc" font-family="sans-serif" font-size="12.5">Input → Fixed Rules → Exact Output</text>
+    </g>
+
+    <g transform="translate(20, 156)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">DATA &amp; FLEXIBILITY</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Structured inputs; consistent results</text>
+    </g>
+
+    <g transform="translate(20, 224)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">HUMAN INVOLVEMENT</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Rule configuration &amp; rare exceptions</text>
+    </g>
+
+    <g transform="translate(20, 292)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">TYPICAL EXAMPLES</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">POS totals, payroll, tax, inventory</text>
+    </g>
+
+    <g transform="translate(20, 364)">
+      <rect width="300" height="58" rx="8" fill="#172554" fill-opacity="0.5" stroke="#3b82f6" stroke-width="1" />
+      <text x="14" y="22" fill="#93c5fd" font-family="sans-serif" font-size="10.5" font-weight="700">CHOOSE WHEN</text>
+      <text x="14" y="42" fill="#ffffff" font-family="sans-serif" font-size="12.5">Calculations &amp; rules must be 100% exact</text>
+    </g>
+  </g>
+
+  <!-- Column 2: AI Automation -->
+  <g transform="translate(430, 138)">
+    <rect width="340" height="442" rx="16" fill="#1e293b" stroke="#06b6d4" stroke-width="2" filter="url(#cardShadow)" />
+    <rect width="340" height="72" rx="16" fill="#083344" fill-opacity="0.75" />
+    <path d="M 0 72 L 340 72" stroke="#334155" stroke-width="1" />
+    <rect x="20" y="18" width="36" height="36" rx="9" fill="#0891b2" />
+    <text x="38" y="42" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">02</text>
+    <text x="68" y="34" fill="#22d3ee" font-family="sans-serif" font-size="17" font-weight="800">AI Automation</text>
+    <text x="68" y="53" fill="#cbd5e1" font-family="sans-serif" font-size="12">Defined Workflow + AI Steps</text>
+
+    <g transform="translate(20, 88)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">EXECUTION PATTERN</text>
+      <text x="14" y="41" fill="#f8fafc" font-family="sans-serif" font-size="12.5">Trigger → AI Step → Rules → Action</text>
+    </g>
+
+    <g transform="translate(20, 156)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">DATA &amp; FLEXIBILITY</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Structured + messy emails &amp; PDFs</text>
+    </g>
+
+    <g transform="translate(20, 224)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">HUMAN INVOLVEMENT</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Schema validation &amp; draft review</text>
+    </g>
+
+    <g transform="translate(20, 292)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">TYPICAL EXAMPLES</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Ticket routing, PDF extraction, CRM</text>
+    </g>
+
+    <g transform="translate(20, 364)">
+      <rect width="300" height="58" rx="8" fill="#083344" fill-opacity="0.6" stroke="#06b6d4" stroke-width="1" />
+      <text x="14" y="22" fill="#67e8f9" font-family="sans-serif" font-size="10.5" font-weight="700">CHOOSE WHEN</text>
+      <text x="14" y="42" fill="#ffffff" font-family="sans-serif" font-size="12.5">Fixed process needs text interpretation</text>
+    </g>
+  </g>
+
+  <!-- Column 3: AI Agents -->
+  <g transform="translate(800, 138)">
+    <rect width="340" height="442" rx="16" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="340" height="72" rx="16" fill="#2e1065" fill-opacity="0.65" />
+    <path d="M 0 72 L 340 72" stroke="#334155" stroke-width="1" />
+    <rect x="20" y="18" width="36" height="36" rx="9" fill="#7c3aed" />
+    <text x="38" y="42" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">03</text>
+    <text x="68" y="34" fill="#c4b5fd" font-family="sans-serif" font-size="17" font-weight="800">AI Agents</text>
+    <text x="68" y="53" fill="#cbd5e1" font-family="sans-serif" font-size="12">Goal-Driven Dynamic Execution</text>
+
+    <g transform="translate(20, 88)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#a78bfa" font-family="sans-serif" font-size="10.5" font-weight="700">EXECUTION PATTERN</text>
+      <text x="14" y="41" fill="#f8fafc" font-family="sans-serif" font-size="12.5">Goal → Plan → Pick Tool → Evaluate</text>
+    </g>
+
+    <g transform="translate(20, 156)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#a78bfa" font-family="sans-serif" font-size="10.5" font-weight="700">DATA &amp; FLEXIBILITY</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Adapts path across changing context</text>
+    </g>
+
+    <g transform="translate(20, 224)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#a78bfa" font-family="sans-serif" font-size="10.5" font-weight="700">HUMAN INVOLVEMENT</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Guardrails, approvals &amp; audit logs</text>
+    </g>
+
+    <g transform="translate(20, 292)">
+      <rect width="300" height="58" rx="8" fill="#0f172a" />
+      <text x="14" y="21" fill="#a78bfa" font-family="sans-serif" font-size="10.5" font-weight="700">TYPICAL EXAMPLES</text>
+      <text x="14" y="41" fill="#cbd5e1" font-family="sans-serif" font-size="12.5">Order investigations, sales research</text>
+    </g>
+
+    <g transform="translate(20, 364)">
+      <rect width="300" height="58" rx="8" fill="#2e1065" fill-opacity="0.55" stroke="#8b5cf6" stroke-width="1" />
+      <text x="14" y="22" fill="#ddd6fe" font-family="sans-serif" font-size="10.5" font-weight="700">CHOOSE WHEN</text>
+      <text x="14" y="42" fill="#ffffff" font-family="sans-serif" font-size="12.5">Next step depends on new discoveries</text>
+    </g>
+  </g>
+
+  <!-- Bottom Key Distinction -->
+  <g transform="translate(60, 600)">
+    <rect width="1080" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <circle cx="24" cy="24" r="5" fill="#10b981" />
+    <text x="42" y="29" fill="#cbd5e1" font-family="sans-serif" font-size="13" font-weight="600">Core Distinction: Traditional software follows fixed rules. AI automation interprets steps inside a flow. AI agents plan actions toward a goal.</text>
+  </g>
+</svg>

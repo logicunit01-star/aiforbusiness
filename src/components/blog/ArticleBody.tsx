@@ -4,6 +4,7 @@ import { HelpCircle, Sparkles, ArrowRight, MessageSquareQuote } from 'lucide-rea
 import AiReadinessCalculator from './AiReadinessCalculator';
 import AiProcessAutomationCalculator from './AiProcessAutomationCalculator';
 import RagReadinessRoiCalculator from './RagReadinessRoiCalculator';
+import AutomationArchitectureCalculator from './AutomationArchitectureCalculator';
 
 interface ArticleBodyProps {
   htmlContent: string;
@@ -23,6 +24,10 @@ const INTERACTIVE_EMBEDS: Array<{ pattern: RegExp; component: React.ReactNode }>
   {
     pattern: /<div id=["']rag-calculator["']>\s*<\/div>/i,
     component: <RagReadinessRoiCalculator />,
+  },
+  {
+    pattern: /<div id=["']automation-architecture-calculator["']>\s*<\/div>/i,
+    component: <AutomationArchitectureCalculator />,
   },
 ];
 
