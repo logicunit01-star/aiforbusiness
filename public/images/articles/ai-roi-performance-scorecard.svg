@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Section -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="275" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#06b6d4" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">ILLUSTRATIVE AI ROI SCORECARD</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="27" font-weight="800" letter-spacing="-0.5">Monthly AI Performance Scorecard: Before vs. After</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">Illustrative example structure tracking productivity, quality, adoption, customer satisfaction, and operating cost together.</text>
+  </g>
+
+  <!-- Top KPI Cards Row (5 metrics) -->
+  <g transform="translate(60, 134)">
+    <!-- Card 1: Productivity -->
+    <rect x="0" y="0" width="204" height="128" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="16" y="26" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">PRODUCTIVITY</text>
+    <text x="16" y="48" fill="#cbd5e1" font-family="sans-serif" font-size="12">Avg Handling Time</text>
+    <text x="16" y="84" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">5 min</text>
+    <text x="16" y="108" fill="#34d399" font-family="sans-serif" font-size="11.5" font-weight="700">Down from 8 min (Target: 4m)</text>
+
+    <!-- Card 2: Quality -->
+    <rect x="219" y="0" width="204" height="128" rx="12" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="235" y="26" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">QUALITY CHECK</text>
+    <text x="235" y="48" fill="#cbd5e1" font-family="sans-serif" font-size="12">Reopened Tickets</text>
+    <text x="235" y="84" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">9%</text>
+    <text x="235" y="108" fill="#34d399" font-family="sans-serif" font-size="11.5" font-weight="700">Down from 10% (Target: 7%)</text>
+
+    <!-- Card 3: Adoption -->
+    <rect x="438" y="0" width="204" height="128" rx="12" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="454" y="26" fill="#818cf8" font-family="sans-serif" font-size="10.5" font-weight="700">ADOPTION</text>
+    <text x="454" y="48" fill="#cbd5e1" font-family="sans-serif" font-size="12">Eligible Tasks w/ AI</text>
+    <text x="454" y="84" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">65%</text>
+    <text x="454" y="108" fill="#93c5fd" font-family="sans-serif" font-size="11.5" font-weight="700">Up from 0% (Target: 80%)</text>
+
+    <!-- Card 4: Customer -->
+    <rect x="657" y="0" width="204" height="128" rx="12" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="673" y="26" fill="#c4b5fd" font-family="sans-serif" font-size="10.5" font-weight="700">CUSTOMER OUTCOME</text>
+    <text x="673" y="48" fill="#cbd5e1" font-family="sans-serif" font-size="12">Satisfaction (CSAT)</text>
+    <text x="673" y="84" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">86%</text>
+    <text x="673" y="108" fill="#34d399" font-family="sans-serif" font-size="11.5" font-weight="700">Up from 85% (Target: 90%)</text>
+
+    <!-- Card 5: Capacity & Cost -->
+    <rect x="876" y="0" width="204" height="128" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)" />
+    <text x="892" y="26" fill="#34d399" font-family="sans-serif" font-size="10.5" font-weight="700">FINANCE SNAPSHOT</text>
+    <text x="892" y="48" fill="#cbd5e1" font-family="sans-serif" font-size="12">AI Operating Cost</text>
+    <text x="892" y="84" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="900">$500<tspan font-size="14" fill="#94a3b8">/mo</tspan></text>
+    <text x="892" y="108" fill="#fbbf24" font-family="sans-serif" font-size="11.5" font-weight="700">Released: 100 hrs ($1,800 cap.)</text>
+  </g>
+
+  <!-- Main Scorecard Table Panel -->
+  <g transform="translate(60, 286)">
+    <rect width="1080" height="300" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="1080" height="46" rx="16" fill="#0f172a" />
+    <text x="24" y="28" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">CATEGORY</text>
+    <text x="200" y="28" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY PERFORMANCE INDICATOR</text>
+    <text x="560" y="28" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">BEFORE AI</text>
+    <text x="740" y="28" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">AFTER AI</text>
+    <text x="920" y="28" fill="#60a5fa" font-family="sans-serif" font-size="11" font-weight="700">TARGET / CADENCE</text>
+
+    <!-- Rows -->
+    <line x1="20" y1="88" x2="1060" y2="88" stroke="#334155" stroke-width="1" />
+    <text x="24" y="73" fill="#60a5fa" font-family="sans-serif" font-size="12.5" font-weight="700">Productivity</text>
+    <text x="200" y="73" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">Average human handling time</text>
+    <text x="560" y="73" fill="#cbd5e1" font-family="monospace" font-size="12.5">8 min</text>
+    <text x="740" y="73" fill="#34d399" font-family="monospace" font-size="12.5" font-weight="700">5 min</text>
+    <text x="920" y="73" fill="#cbd5e1" font-family="sans-serif" font-size="12">4 min • Weekly</text>
+
+    <line x1="20" y1="130" x2="1060" y2="130" stroke="#334155" stroke-width="1" />
+    <text x="24" y="115" fill="#22d3ee" font-family="sans-serif" font-size="12.5" font-weight="700">Operations</text>
+    <text x="200" y="115" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">Monthly support inquiries processed</text>
+    <text x="560" y="115" fill="#cbd5e1" font-family="monospace" font-size="12.5">2,000</text>
+    <text x="740" y="115" fill="#ffffff" font-family="monospace" font-size="12.5" font-weight="700">2,000</text>
+    <text x="920" y="115" fill="#cbd5e1" font-family="sans-serif" font-size="12">2,000+ • Weekly</text>
+
+    <line x1="20" y1="172" x2="1060" y2="172" stroke="#334155" stroke-width="1" />
+    <text x="24" y="157" fill="#818cf8" font-family="sans-serif" font-size="12.5" font-weight="700">Quality</text>
+    <text x="200" y="157" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">Reopened ticket rate</text>
+    <text x="560" y="157" fill="#cbd5e1" font-family="monospace" font-size="12.5">10%</text>
+    <text x="740" y="157" fill="#34d399" font-family="monospace" font-size="12.5" font-weight="700">9%</text>
+    <text x="920" y="157" fill="#cbd5e1" font-family="sans-serif" font-size="12">7% • Monthly</text>
+
+    <line x1="20" y1="214" x2="1060" y2="214" stroke="#334155" stroke-width="1" />
+    <text x="24" y="199" fill="#c4b5fd" font-family="sans-serif" font-size="12.5" font-weight="700">Adoption</text>
+    <text x="200" y="199" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">Eligible tasks assisted by AI</text>
+    <text x="560" y="199" fill="#cbd5e1" font-family="monospace" font-size="12.5">0%</text>
+    <text x="740" y="199" fill="#93c5fd" font-family="monospace" font-size="12.5" font-weight="700">65%</text>
+    <text x="920" y="199" fill="#cbd5e1" font-family="sans-serif" font-size="12">80% • Weekly</text>
+
+    <line x1="20" y1="256" x2="1060" y2="256" stroke="#334155" stroke-width="1" />
+    <text x="24" y="241" fill="#34d399" font-family="sans-serif" font-size="12.5" font-weight="700">Finance</text>
+    <text x="200" y="241" fill="#e2e8f0" font-family="sans-serif" font-size="12.5">Incremental monthly AI operating cost</text>
+    <text x="560" y="241" fill="#cbd5e1" font-family="sans-serif" font-size="12">Existing process</text>
+    <text x="740" y="241" fill="#fbbf24" font-family="monospace" font-size="12.5" font-weight="700">$500 / mo</text>
+    <text x="920" y="241" fill="#cbd5e1" font-family="sans-serif" font-size="12">Review vs benefits • Quarterly</text>
+
+    <text x="24" y="282" fill="#94a3b8" font-family="sans-serif" font-size="11.5">Note: Figures are illustrative only to demonstrate scorecard structure—always verify attribution and separate capacity from cash savings.</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(60, 604)">
+    <rect width="1080" height="44" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="24" y="27" fill="#cbd5e1" font-family="sans-serif" font-size="12.5" font-weight="600">Review Cadence: Daily (errors/alerts)  •  Weekly (adoption &amp; handling time)  •  Monthly (costs &amp; quality)  •  Quarterly (ROI &amp; scale/stop decisions)</text>
+  </g>
+</svg>

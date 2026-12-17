@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Header -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="230" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#10b981" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">MEASUREMENT FRAMEWORK</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="27" font-weight="800" letter-spacing="-0.5">How AI Usage Connects to Real Business ROI</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">Technical accuracy and employee adoption only generate ROI when they measurably improve business economics.</text>
+  </g>
+
+  <!-- Stage Connectors -->
+  <path d="M 262 315 L 281 315" stroke="#3b82f6" stroke-width="2.5" />
+  <polygon points="278,309 286,315 278,321" fill="#3b82f6" />
+
+  <path d="M 484 315 L 503 315" stroke="#06b6d4" stroke-width="2.5" />
+  <polygon points="500,309 508,315 500,321" fill="#06b6d4" />
+
+  <path d="M 706 315 L 725 315" stroke="#6366f1" stroke-width="2.5" />
+  <polygon points="722,309 730,315 722,321" fill="#6366f1" />
+
+  <path d="M 928 315 L 947 315" stroke="#10b981" stroke-width="2.5" />
+  <polygon points="944,309 952,315 944,321" fill="#10b981" />
+
+  <!-- Stage 1: Technical Performance -->
+  <g transform="translate(60, 148)">
+    <rect width="200" height="340" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="58" rx="14" fill="#172554" fill-opacity="0.7" />
+    <text x="16" y="25" fill="#60a5fa" font-family="sans-serif" font-size="10" font-weight="700">DIMENSION 1</text>
+    <text x="16" y="45" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Tech Performance</text>
+
+    <text x="16" y="88" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY QUESTION</text>
+    <text x="16" y="108" fill="#e2e8f0" font-family="sans-serif" font-size="12">Does the system work</text>
+    <text x="16" y="125" fill="#e2e8f0" font-family="sans-serif" font-size="12">accurately &amp; reliably?</text>
+
+    <rect x="14" y="148" width="172" height="128" rx="8" fill="#0f172a" />
+    <text x="24" y="170" fill="#60a5fa" font-family="sans-serif" font-size="10.5" font-weight="700">METRICS</text>
+    <text x="24" y="192" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Task success rate</text>
+    <text x="24" y="212" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Sample accuracy</text>
+    <text x="24" y="232" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Error &amp; failure rate</text>
+    <text x="24" y="252" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Latency &amp; uptime</text>
+
+    <text x="16" y="308" fill="#94a3b8" font-family="sans-serif" font-size="11">High accuracy alone</text>
+    <text x="16" y="324" fill="#fca5a5" font-family="sans-serif" font-size="11" font-weight="700">does not equal ROI.</text>
+  </g>
+
+  <!-- Stage 2: Employee Adoption -->
+  <g transform="translate(282, 148)">
+    <rect width="200" height="340" rx="14" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="58" rx="14" fill="#083344" fill-opacity="0.7" />
+    <text x="16" y="25" fill="#22d3ee" font-family="sans-serif" font-size="10" font-weight="700">DIMENSION 2</text>
+    <text x="16" y="45" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Staff Adoption</text>
+
+    <text x="16" y="88" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY QUESTION</text>
+    <text x="16" y="108" fill="#e2e8f0" font-family="sans-serif" font-size="12">Do employees use and</text>
+    <text x="16" y="125" fill="#e2e8f0" font-family="sans-serif" font-size="12">trust the workflow?</text>
+
+    <rect x="14" y="148" width="172" height="128" rx="8" fill="#0f172a" />
+    <text x="24" y="170" fill="#22d3ee" font-family="sans-serif" font-size="10.5" font-weight="700">METRICS</text>
+    <text x="24" y="192" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Weekly active users</text>
+    <text x="24" y="212" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Eligible tasks run</text>
+    <text x="24" y="232" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Output acceptance</text>
+    <text x="24" y="252" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Override frequency</text>
+
+    <text x="16" y="308" fill="#94a3b8" font-family="sans-serif" font-size="11">Active usage alone</text>
+    <text x="16" y="324" fill="#fca5a5" font-family="sans-serif" font-size="11" font-weight="700">does not prove profit.</text>
+  </g>
+
+  <!-- Stage 3: Operational Gains -->
+  <g transform="translate(504, 148)">
+    <rect width="200" height="340" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="58" rx="14" fill="#1e1b4b" fill-opacity="0.7" />
+    <text x="16" y="25" fill="#818cf8" font-family="sans-serif" font-size="10" font-weight="700">DIMENSION 3</text>
+    <text x="16" y="45" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Operational Gains</text>
+
+    <text x="16" y="88" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY QUESTION</text>
+    <text x="16" y="108" fill="#e2e8f0" font-family="sans-serif" font-size="12">Is the end-to-end work</text>
+    <text x="16" y="125" fill="#e2e8f0" font-family="sans-serif" font-size="12">faster with fewer errors?</text>
+
+    <rect x="14" y="148" width="172" height="128" rx="8" fill="#0f172a" />
+    <text x="24" y="170" fill="#818cf8" font-family="sans-serif" font-size="10.5" font-weight="700">METRICS</text>
+    <text x="24" y="192" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Avg handling time</text>
+    <text x="24" y="212" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Throughput / shift</text>
+    <text x="24" y="232" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Rework &amp; defect rate</text>
+    <text x="24" y="252" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Backlog reduction</text>
+
+    <text x="16" y="308" fill="#94a3b8" font-family="sans-serif" font-size="11">Check quality alongside</text>
+    <text x="16" y="324" fill="#c7d2fe" font-family="sans-serif" font-size="11" font-weight="700">cycle speed.</text>
+  </g>
+
+  <!-- Stage 4: Business & Customer Outcomes -->
+  <g transform="translate(726, 148)">
+    <rect width="200" height="340" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="58" rx="14" fill="#2e1065" fill-opacity="0.7" />
+    <text x="16" y="25" fill="#c4b5fd" font-family="sans-serif" font-size="10" font-weight="700">DIMENSION 4</text>
+    <text x="16" y="45" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Business Outcomes</text>
+
+    <text x="16" y="88" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY QUESTION</text>
+    <text x="16" y="108" fill="#e2e8f0" font-family="sans-serif" font-size="12">Are customers &amp; sales</text>
+    <text x="16" y="125" fill="#e2e8f0" font-family="sans-serif" font-size="12">measurably improving?</text>
+
+    <rect x="14" y="148" width="172" height="128" rx="8" fill="#0f172a" />
+    <text x="24" y="170" fill="#c4b5fd" font-family="sans-serif" font-size="10.5" font-weight="700">METRICS</text>
+    <text x="24" y="192" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• CSAT &amp; retention</text>
+    <text x="24" y="212" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Lead conversion rate</text>
+    <text x="24" y="232" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• First-contact resolve</text>
+    <text x="24" y="252" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">• Incremental profit</text>
+
+    <text x="16" y="308" fill="#94a3b8" font-family="sans-serif" font-size="11">Validate attribution</text>
+    <text x="16" y="324" fill="#ddd6fe" font-family="sans-serif" font-size="11" font-weight="700">with baseline groups.</text>
+  </g>
+
+  <!-- Stage 5: Financial ROI -->
+  <g transform="translate(948, 148)">
+    <rect width="192" height="340" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="2" filter="url(#shadow)" />
+    <rect width="192" height="58" rx="14" fill="#064e3b" fill-opacity="0.7" />
+    <text x="16" y="25" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="700">DIMENSION 5</text>
+    <text x="16" y="45" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="800">Financial ROI</text>
+
+    <text x="16" y="88" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700">KEY QUESTION</text>
+    <text x="16" y="108" fill="#e2e8f0" font-family="sans-serif" font-size="12">Do verified gains exceed</text>
+    <text x="16" y="125" fill="#e2e8f0" font-family="sans-serif" font-size="12">Total Cost of Ownership?</text>
+
+    <rect x="14" y="148" width="164" height="128" rx="8" fill="#0f172a" />
+    <text x="24" y="170" fill="#34d399" font-family="sans-serif" font-size="10.5" font-weight="700">METRICS</text>
+    <text x="24" y="192" fill="#ffffff" font-family="sans-serif" font-size="11.5">• Net financial benefit</text>
+    <text x="24" y="212" fill="#ffffff" font-family="sans-serif" font-size="11.5">• ROI (%) vs TCO</text>
+    <text x="24" y="232" fill="#ffffff" font-family="sans-serif" font-size="11.5">• Payback period</text>
+    <text x="24" y="252" fill="#ffffff" font-family="sans-serif" font-size="11.5">• Cost per outcome</text>
+
+    <text x="16" y="308" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">Action: Scale, Improve,</text>
+    <text x="16" y="324" fill="#34d399" font-family="sans-serif" font-size="11" font-weight="700">or Stop Investment.</text>
+  </g>
+
+  <!-- Bottom Distinction Callout -->
+  <g transform="translate(60, 514)">
+    <rect width="1080" height="124" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <text x="24" y="30" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="800">DO NOT CONFUSE USAGE WITH VALUE:</text>
+
+    <rect x="24" y="46" width="328" height="60" rx="8" fill="#1e293b" />
+    <text x="38" y="69" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">AI Usage = Activity</text>
+    <text x="38" y="90" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">"80 employees use the AI assistant"</text>
+
+    <rect x="376" y="46" width="328" height="60" rx="8" fill="#1e293b" />
+    <text x="390" y="69" fill="#22d3ee" font-family="sans-serif" font-size="11.5" font-weight="700">AI Performance = Technical Output</text>
+    <text x="390" y="90" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">"92% of ticket classifications are correct"</text>
+
+    <rect x="728" y="46" width="328" height="60" rx="8" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-width="1" />
+    <text x="742" y="69" fill="#34d399" font-family="sans-serif" font-size="11.5" font-weight="700">Business Value = Financial Result</text>
+    <text x="742" y="90" fill="#ffffff" font-family="sans-serif" font-size="11.5">"Handling cost dropped &amp; CSAT held steady"</text>
+  </g>
+</svg>

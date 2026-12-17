@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="405" x2="1200" y2="405" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="200" y1="0" x2="200" y2="675" />
+    <line x1="400" y1="0" x2="400" y2="675" />
+    <line x1="600" y1="0" x2="600" y2="675" />
+    <line x1="800" y1="0" x2="800" y2="675" />
+    <line x1="1000" y1="0" x2="1000" y2="675" />
+  </g>
+
+  <!-- Title Header -->
+  <g transform="translate(60, 34)">
+    <rect x="0" y="0" width="245" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#3b82f6" />
+    <text x="26" y="17" fill="#94a3b8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">TOTAL COST OF OWNERSHIP</text>
+
+    <text x="0" y="56" fill="#ffffff" font-family="sans-serif" font-size="27" font-weight="800" letter-spacing="-0.5">AI Total Cost of Ownership (TCO): Beyond the API Bill</text>
+    <text x="0" y="80" fill="#94a3b8" font-family="sans-serif" font-size="14">Accurate AI ROI accounts for every one-time implementation cost and recurring monthly operating expense.</text>
+  </g>
+
+  <!-- Left Card: One-Time Implementation Costs -->
+  <g transform="translate(60, 140)">
+    <rect width="520" height="440" rx="16" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="520" height="68" rx="16" fill="#172554" fill-opacity="0.7" />
+    <path d="M 0 68 L 520 68" stroke="#334155" stroke-width="1" />
+    <text x="24" y="32" fill="#60a5fa" font-family="sans-serif" font-size="18" font-weight="800">One-Time Implementation Costs</text>
+    <text x="24" y="52" fill="#cbd5e1" font-family="sans-serif" font-size="12">Upfront capital required to scope, build, secure, and launch</text>
+
+    <g transform="translate(20, 86)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">1. Discovery &amp; Process Mapping</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Business analysis, workflow audit, KPI definition</text>
+    </g>
+
+    <g transform="translate(20, 142)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">2. Initial Development &amp; Prompt Engineering</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Application code, orchestration, guardrails, schema design</text>
+    </g>
+
+    <g transform="translate(20, 198)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">3. Software &amp; API Integrations</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Connecting CRM, ERP, help desk, SQL, and auth boundaries</text>
+    </g>
+
+    <g transform="translate(20, 254)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">4. Data Preparation &amp; Cleaning</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Deduplicating policies, labeling test sets, indexing docs</text>
+    </g>
+
+    <g transform="translate(20, 310)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#60a5fa" font-family="sans-serif" font-size="11.5" font-weight="700">5. Security Review, Testing &amp; Training</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">RBAC checks, edge-case evals, staff onboarding sessions</text>
+    </g>
+
+    <rect x="20" y="372" width="480" height="48" rx="8" fill="#172554" fill-opacity="0.45" stroke="#3b82f6" stroke-width="1" />
+    <text x="36" y="401" fill="#e2e8f0" font-family="sans-serif" font-size="12" font-weight="600">Feeds directly into Payback Period = Initial Investment / Net Monthly Gain</text>
+  </g>
+
+  <!-- Right Card: Recurring Monthly Operating Costs -->
+  <g transform="translate(620, 140)">
+    <rect width="520" height="440" rx="16" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="520" height="68" rx="16" fill="#083344" fill-opacity="0.7" />
+    <path d="M 0 68 L 520 68" stroke="#334155" stroke-width="1" />
+    <text x="24" y="32" fill="#22d3ee" font-family="sans-serif" font-size="18" font-weight="800">Recurring Monthly Operating Costs</text>
+    <text x="24" y="52" fill="#cbd5e1" font-family="sans-serif" font-size="12">Ongoing expenses that scale with real production traffic</text>
+
+    <g transform="translate(20, 86)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#22d3ee" font-family="sans-serif" font-size="11.5" font-weight="700">1. AI Model Usage (Tokens &amp; API Calls)</text>
+      <text x="464" y="31" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">Example: $120/mo</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">LLM inference, embeddings, classification requests</text>
+    </g>
+
+    <g transform="translate(20, 142)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#22d3ee" font-family="sans-serif" font-size="11.5" font-weight="700">2. Software &amp; Automation Subscriptions</text>
+      <text x="464" y="31" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">Example: $80/mo</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Workflow tools, AI SaaS tiers, vector search plans</text>
+    </g>
+
+    <g transform="translate(20, 198)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#22d3ee" font-family="sans-serif" font-size="11.5" font-weight="700">3. Cloud Hosting, Storage &amp; Networking</text>
+      <text x="464" y="31" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">Example: $40/mo</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Compute servers, databases, logs, document storage</text>
+    </g>
+
+    <g transform="translate(20, 254)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#22d3ee" font-family="sans-serif" font-size="11.5" font-weight="700">4. Monitoring, Maintenance &amp; Model Updates</text>
+      <text x="464" y="31" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11.5">Example: $100/mo</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Telemetry alerts, bug fixes, prompt &amp; API maintenance</text>
+    </g>
+
+    <g transform="translate(20, 310)">
+      <rect width="480" height="48" rx="8" fill="#0f172a" />
+      <text x="16" y="21" fill="#f59e0b" font-family="sans-serif" font-size="11.5" font-weight="700">5. Human Quality Review &amp; Exceptions</text>
+      <text x="464" y="31" text-anchor="end" fill="#fbbf24" font-family="monospace" font-size="11.5">Example: $160/mo</text>
+      <text x="16" y="39" fill="#cbd5e1" font-family="sans-serif" font-size="11.5">Staff time verifying drafts, handling flagged edge cases</text>
+    </g>
+
+    <rect x="20" y="372" width="480" height="48" rx="8" fill="#083344" fill-opacity="0.55" stroke="#06b6d4" stroke-width="1" />
+    <text x="36" y="401" fill="#ffffff" font-family="sans-serif" font-size="12.5" font-weight="700">Illustrative Monthly Operating Total: $500/mo</text>
+    <text x="464" y="401" text-anchor="end" fill="#67e8f9" font-family="sans-serif" font-size="11">(Not a vendor quote)</text>
+  </g>
+
+  <!-- Footer -->
+  <g transform="translate(60, 598)">
+    <rect width="1080" height="48" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <circle cx="24" cy="24" r="5" fill="#f59e0b" />
+    <text x="42" y="29" fill="#cbd5e1" font-family="sans-serif" font-size="13" font-weight="600">Warning: Model costs at pilot volume look tiny—always project recurring token, review, and maintenance spend at full production scale.</text>
+  </g>
+</svg>

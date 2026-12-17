@@ -5,6 +5,7 @@ import AiReadinessCalculator from './AiReadinessCalculator';
 import AiProcessAutomationCalculator from './AiProcessAutomationCalculator';
 import RagReadinessRoiCalculator from './RagReadinessRoiCalculator';
 import AutomationArchitectureCalculator from './AutomationArchitectureCalculator';
+import AiRoiCalculator from './AiRoiCalculator';
 
 interface ArticleBodyProps {
   htmlContent: string;
@@ -28,6 +29,10 @@ const INTERACTIVE_EMBEDS: Array<{ pattern: RegExp; component: React.ReactNode }>
   {
     pattern: /<div id=["']automation-architecture-calculator["']>\s*<\/div>/i,
     component: <AutomationArchitectureCalculator />,
+  },
+  {
+    pattern: /<div id=["']ai-roi-calculator["']>\s*<\/div>/i,
+    component: <AiRoiCalculator />,
   },
 ];
 

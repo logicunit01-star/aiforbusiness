@@ -2,7 +2,8 @@ export type ArticleCategory =
   | 'AI Automation'
   | 'AI Tools'
   | 'Business Strategy'
-  | 'AI Development';
+  | 'AI Development'
+  | 'AI Implementation';
 
 export interface ArticleFaq {
   question: string;
